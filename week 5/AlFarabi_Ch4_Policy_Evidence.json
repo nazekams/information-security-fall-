@@ -1,0 +1,428 @@
+{
+  "institution": "Al-Farabi Kazakh National University",
+  "scenario": "fictional Alatau Research Services",
+  "reference_date": "2026-11-13",
+  "policy": {
+    "policy_id": "ISSP-AI-01",
+    "version": "0.1",
+    "status": "student draft",
+    "title": "Responsible Use of Generative AI",
+    "owner": "Security Lead",
+    "approver": "Operations Director (approval proposed, not granted)",
+    "effective_date": "2026-11-20 (proposed)",
+    "review_due": "2027-02-18 (proposed)",
+    "purpose_scope": "All 80 staff and contractors who use AI for work at fictional Alatau Research Services.",
+    "authorised_use": "Approved tasks with Public released content or Internal data in the approved organisation AI tenant.",
+    "prohibited_use": "No Restricted participant records, passwords, credentials or unpublished confidential records in any AI tool.",
+    "systems_management": "IT keeps approved tool and access lists, checks training, reviews roles every 90 days and stores small metadata logs.",
+    "reporting_enforcement": "Report possible mistakes to the Security Lead within one working hour of discovery; investigate fairly.",
+    "review_modification": "Security Lead reviews quarterly or after a big incident or technology change; director approves new versions.",
+    "exceptions": "Written risk review, named approver, time limit and extra controls; never bypass the Restricted ban.",
+    "liability_limits": "This teaching draft is not legal advice and does not remove duties under applicable law."
+  },
+  "policy_text": "Responsible Use of Generative AI — ISSP-AI-01 (Student draft)\n\n1. Why we have this policy. Alatau Research Services has 80 staff members who work with\nresearch information. AI can help us write and understand text, but it can also make\nmistakes or reveal private information. This policy explains how staff and contractors\nmay use AI for work. It covers AI websites, chatbots, assistants and AI features in\nother software. The Security Lead owns the policy. The Operations Director must approve\nit before real use. This is a fictional class exercise, not an approved company policy.\n\n2. What is allowed. Before sending any text to an AI tool, the employee must check its\ninformation class and confirm that the task is approved. Public text can go to a public\nAI service only after an authorised release decision has been recorded. Internal notes\nmay go only to the organisation's approved AI tenant and only for an approved work task.\nIf the employee is unsure about a label or a tool, they must stop and ask the Security\nLead. A safe choice is to use made-up information instead of real research notes.\n\nFor example, an employee can enter this synthetic prompt into the approved tool:\n'Summarise these fake meeting notes in three short points: Team A planned a workshop,\nbooked a room, and asked for two volunteers.' No real person or participant is named.\nThe worker must read the answer and check it against the source before using it.\n\n3. What is not allowed. Nobody may send Restricted participant information, credentials,\npasswords or unpublished confidential records to any AI tool in this exercise. This\nrule also applies when a manager asks for help or an employee thinks the tool is safe.\nDo not copy a secret into a prompt, upload a confidential file or ask AI to make a final\nresearch decision without checking it. Do not describe invented information as a fact.\n\n4. How we manage access. IT gives access to the approved tenant only for approved roles\nand tasks. Staff complete a short AI safety briefing before normal access. IT checks\nactive users and roles every 90 days and records the reviewer, date and result. The\napproved-tool list is kept by IT. The system should deny unknown users and tools by\ndefault. IT keeps only useful audit details, such as user ID, time, tool and action.\nFor this exercise, a proposed 30-day log period helps review recent events while keeping\nless information. The actual period must be checked against local law, contracts and\nincident needs. Prompt text and Restricted data must not be stored in this log.\n\n5. Human review and incidents. The employee who uses AI is responsible for checking\nimportant facts, quotes and private information in the output. Before a report is sent,\na second staff reviewer should check high-impact summaries. If something may have been\nsent to the wrong tool, the employee must stop, not delete evidence, and contact the\nSecurity Lead within one working hour after finding the problem. This is our proposed\ninternal target, not a statement about a legal reporting deadline. The Security Lead\nopens a ticket, checks the risk and decides what next steps are needed. The ticket\nshould not include the actual leaked prompt if it contains Restricted information.\nRepeated or serious rule breaks may lead to training, access removal or a fair review\nunder company rules and applicable law.\n\n6. Exceptions. A manager can ask the Risk Owner for a short written exception when a\nsafe work task cannot follow a normal process. The request must name the rule, reason,\nrisk, extra controls, approver, start date and end date. IT must check the approval\nbefore using it and close or review it at expiry. No exception can allow Restricted\ninformation in AI tools or remove required human review. A safe alternative is a\nsupervised session using fake or approved Internal data in the approved tenant.\n\n7. Review and limits. The Security Lead reviews this policy every 90 days, after a major\nincident, or when tools and rules change. Staff receive the new version and can ask\nquestions before acknowledging it. Acknowledgement means they received the policy; it\ndoes not prove they understood every rule. This policy does not replace Kazakhstan law,\ncontracts or the rights of data subjects. Legal and privacy requirements must be\nchecked with current official sources before the draft is used outside this class.",
+  "mandatory_rules": [
+    {
+      "id": "AI-01",
+      "actor": "Employee",
+      "action": "check classification and task approval before submitting text",
+      "condition": "before every work AI request",
+      "evidence": "classification checklist metadata",
+      "risk_id": "R1"
+    },
+    {
+      "id": "AI-02",
+      "actor": "Employee",
+      "action": "send Public text to public AI only after release approval",
+      "condition": "when using public AI",
+      "evidence": "approved release record ID",
+      "risk_id": "R2"
+    },
+    {
+      "id": "AI-03",
+      "actor": "Employee",
+      "action": "use only the approved organisation tenant for Internal text",
+      "condition": "Internal data and approved work task",
+      "evidence": "approved tenant list and tool decision",
+      "risk_id": "R2"
+    },
+    {
+      "id": "AI-04",
+      "actor": "All staff",
+      "action": "never submit Restricted data, credentials or unpublished confidential records",
+      "condition": "any AI tool, including during exceptions",
+      "evidence": "synthetic denial test and incident check",
+      "risk_id": "R1"
+    },
+    {
+      "id": "AI-05",
+      "actor": "Output owner",
+      "action": "check facts and sign off before using generated output",
+      "condition": "before a work output is sent",
+      "evidence": "human review record ID",
+      "risk_id": "R3"
+    },
+    {
+      "id": "AI-06",
+      "actor": "Employee",
+      "action": "report a suspected AI disclosure to the Security Lead",
+      "condition": "within one working hour after discovering it",
+      "evidence": "incident ticket times without sensitive prompt",
+      "risk_id": "R5"
+    },
+    {
+      "id": "AI-07",
+      "actor": "IT Administrator",
+      "action": "review AI role access and record the result",
+      "condition": "every 90 days",
+      "evidence": "dated access review and reviewer name",
+      "risk_id": "R4"
+    },
+    {
+      "id": "AI-08",
+      "actor": "Risk Owner",
+      "action": "approve exceptions with extra controls and expiry",
+      "condition": "before any temporary exception, not for AI-04 or AI-05",
+      "evidence": "risk-reviewed exception register",
+      "risk_id": "R6"
+    },
+    {
+      "id": "AI-09",
+      "actor": "IT Administrator",
+      "action": "check training before normal AI access",
+      "condition": "before tenant access; supervised short exception may apply",
+      "evidence": "training record or valid exception ID",
+      "risk_id": "R4"
+    }
+  ],
+  "risk_register": [
+    {
+      "id": "R1",
+      "asset": "participant records",
+      "actor": "research employee",
+      "scenario": "An employee pastes Restricted participant data into an AI prompt.",
+      "impact": 5,
+      "likelihood": 3,
+      "control": "AI-01 and AI-04: classify and block Restricted data",
+      "owner": "Security Lead",
+      "evidence": "classification checklist and synthetic denial test",
+      "priority_score": 15
+    },
+    {
+      "id": "R2",
+      "asset": "internal research notes",
+      "actor": "research employee",
+      "scenario": "An employee puts Internal notes into a public AI service.",
+      "impact": 4,
+      "likelihood": 3,
+      "control": "AI-02 and AI-03: release check and approved tenant",
+      "owner": "Research Manager",
+      "evidence": "approved-tool list and synthetic tool checks",
+      "priority_score": 12
+    },
+    {
+      "id": "R3",
+      "asset": "research summary",
+      "actor": "research employee",
+      "scenario": "A wrong AI answer is sent to a client without checking it.",
+      "impact": 4,
+      "likelihood": 3,
+      "control": "AI-05: human review before use",
+      "owner": "Research Manager",
+      "evidence": "review sign-off and sample review record",
+      "priority_score": 12
+    },
+    {
+      "id": "R4",
+      "asset": "AI workspace access",
+      "actor": "former or untrained staff member",
+      "scenario": "A person uses the approved AI tool without current access or training.",
+      "impact": 4,
+      "likelihood": 2,
+      "control": "AI-07 and AI-09: access reviews and training",
+      "owner": "IT Administrator",
+      "evidence": "90-day access report and training list",
+      "priority_score": 8
+    },
+    {
+      "id": "R5",
+      "asset": "incident response",
+      "actor": "employee",
+      "scenario": "An accidental AI disclosure is not reported quickly.",
+      "impact": 4,
+      "likelihood": 3,
+      "control": "AI-06: report within one working hour of discovery",
+      "owner": "Security Lead",
+      "evidence": "ticket timestamps, without the leaked prompt",
+      "priority_score": 12
+    },
+    {
+      "id": "R6",
+      "asset": "policy exceptions",
+      "actor": "manager",
+      "scenario": "A temporary permission is left active after its expiry date.",
+      "impact": 4,
+      "likelihood": 2,
+      "control": "AI-08: documented, expiring approval",
+      "owner": "Risk Owner",
+      "evidence": "exception register and expiry check",
+      "priority_score": 8
+    }
+  ],
+  "classifications": {
+    "1": {
+      "form": "policy",
+      "scope": "EISP",
+      "rationale": "This is a general rule for the whole organisation."
+    },
+    "2": {
+      "form": "policy",
+      "scope": "ISSP",
+      "rationale": "This is a required rule for the special issue of AI use."
+    },
+    "3": {
+      "form": "standard",
+      "scope": "ISSP",
+      "rationale": "It gives a required protection method for Restricted data; I assume it supports the data handling ISSP."
+    },
+    "4": {
+      "form": "guideline",
+      "scope": "ISSP",
+      "rationale": "The word consider makes this advice about using AI, not a strict rule."
+    },
+    "5": {
+      "form": "procedure",
+      "scope": "ISSP",
+      "rationale": "It lists steps to report an AI problem."
+    },
+    "6": {
+      "form": "practice",
+      "scope": "EISP",
+      "rationale": "It describes work that has already happened; I assume the access review is part of general security governance."
+    },
+    "7": {
+      "form": "standard",
+      "scope": "SysSP",
+      "rationale": "It gives a specific setting for one research-share service."
+    },
+    "8": {
+      "form": "policy",
+      "scope": "EISP",
+      "rationale": "The board gives security responsibility to a named role for the whole company."
+    },
+    "9": {
+      "form": "standard",
+      "scope": "ISSP",
+      "rationale": "It gives a measurable 90-day AI access review requirement."
+    },
+    "10": {
+      "form": "guideline",
+      "scope": "EISP",
+      "rationale": "It is a recommendation; I assume it is part of general staff security advice."
+    },
+    "11": {
+      "form": "procedure",
+      "scope": "SysSP",
+      "rationale": "These are steps to remove a user role from a system and test the result."
+    },
+    "12": {
+      "form": "practice",
+      "scope": "SysSP",
+      "rationale": "It is dated evidence about the current permission settings of a system."
+    }
+  },
+  "rollout_plan": [
+    {
+      "stage": "development",
+      "owner": "Security Lead",
+      "evidence": "draft ISSP-AI-01 v0.1",
+      "measure": "all sections filled",
+      "deadline": "2026-11-16"
+    },
+    {
+      "stage": "risk/legal check",
+      "owner": "Risk Owner and Legal Adviser",
+      "evidence": "risk comments and open issues list",
+      "measure": "all critical questions assigned",
+      "deadline": "2026-11-17"
+    },
+    {
+      "stage": "approval",
+      "owner": "Operations Director",
+      "evidence": "signed version or rejection",
+      "measure": "one recorded decision",
+      "deadline": "2026-11-19"
+    },
+    {
+      "stage": "distribution",
+      "owner": "HR Coordinator",
+      "evidence": "versioned staff notice",
+      "measure": "80 of 80 staff sent the policy",
+      "deadline": "2026-11-20"
+    },
+    {
+      "stage": "training and comprehension",
+      "owner": "Training Lead",
+      "evidence": "language-accessible materials and quiz results",
+      "measure": "quiz reviewed for unclear questions",
+      "deadline": "2026-11-23"
+    },
+    {
+      "stage": "acknowledgement",
+      "owner": "HR Coordinator",
+      "evidence": "receipt log with version and date",
+      "measure": "100% receipt or follow-up",
+      "deadline": "2026-11-25"
+    },
+    {
+      "stage": "technical enforcement",
+      "owner": "IT Administrator",
+      "evidence": "tool list, access tests and incident route check",
+      "measure": "both positive and negative tests pass",
+      "deadline": "2026-11-26"
+    },
+    {
+      "stage": "review and update",
+      "owner": "Security Lead",
+      "evidence": "dated review record and change log",
+      "measure": "first review held by due date",
+      "deadline": "2027-02-18"
+    }
+  ],
+  "exception_record": {
+    "exception_id": "EX-001",
+    "requester_role": "Research Manager",
+    "policy_rule_id": "AI-09",
+    "business_need": "A new researcher needs one supervised session before the full AI training.",
+    "risk_owner": "Security Lead",
+    "approver": "Operations Director (fictional approval for a scenario test)",
+    "compensating_controls": "Research Manager supervises; approved tenant; only synthetic/Internal approved data; no Restricted content; log only metadata.",
+    "start_date": "2026-11-21",
+    "expiry_date": "2026-11-28",
+    "closure_evidence": "IT disables the temporary permission on expiry; an access denial and ticket closure must be recorded."
+  },
+  "permission_evidence": {
+    "status": "not run"
+  },
+  "traceability": [
+    {
+      "risk_id": "R1",
+      "rule_id": "AI-01",
+      "control_id": "C-CLASSIFY",
+      "test_ids": [
+        "T01"
+      ],
+      "evidence_reference": "F1 synthetic T01 result"
+    },
+    {
+      "risk_id": "R2",
+      "rule_id": "AI-02",
+      "control_id": "C-RELEASE",
+      "test_ids": [
+        "T02"
+      ],
+      "evidence_reference": "F1 synthetic T02 result"
+    },
+    {
+      "risk_id": "R2",
+      "rule_id": "AI-03",
+      "control_id": "C-TENANT",
+      "test_ids": [
+        "T03"
+      ],
+      "evidence_reference": "F1 synthetic T03 result"
+    },
+    {
+      "risk_id": "R1",
+      "rule_id": "AI-04",
+      "control_id": "C-RESTRICTED",
+      "test_ids": [
+        "T04"
+      ],
+      "evidence_reference": "F1 synthetic T04 result"
+    },
+    {
+      "risk_id": "R3",
+      "rule_id": "AI-05",
+      "control_id": "C-REVIEW",
+      "test_ids": [
+        "T05"
+      ],
+      "evidence_reference": "F1 synthetic T05 result"
+    },
+    {
+      "risk_id": "R5",
+      "rule_id": "AI-06",
+      "control_id": "C-REPORT",
+      "test_ids": [
+        "T06"
+      ],
+      "evidence_reference": "F1 synthetic T06 result"
+    },
+    {
+      "risk_id": "R4",
+      "rule_id": "AI-07",
+      "control_id": "C-ACCESS",
+      "test_ids": [
+        "T07"
+      ],
+      "evidence_reference": "F1 synthetic T07 result"
+    },
+    {
+      "risk_id": "R6",
+      "rule_id": "AI-08",
+      "control_id": "C-EXCEPTION",
+      "test_ids": [
+        "T08"
+      ],
+      "evidence_reference": "F1 synthetic T08 result"
+    },
+    {
+      "risk_id": "R4",
+      "rule_id": "AI-09",
+      "control_id": "C-TRAINING",
+      "test_ids": [
+        "T09"
+      ],
+      "evidence_reference": "F1 synthetic T09 result"
+    }
+  ],
+  "sources": [
+    {
+      "title": "NIST Cybersecurity Framework 2.0",
+      "version": "2024",
+      "url": "https://doi.org/10.6028/NIST.CSWP.29",
+      "supports": "F6 outcome mapping, including policy GV.PO-01 and GV.PO-02",
+      "applicability": "voluntary teaching framework; not certification or proof of Kazakhstan law"
+    },
+    {
+      "title": "Kazakhstan Law On Personal Data and their Protection, No. 94-V",
+      "version": "21 May 2013; Adilet updated text checked 14 Nov 2026",
+      "url": "https://adilet.zan.kz/rus/docs/Z1300000094",
+      "supports": "Question 1: check legal basis, protection and duties when handling participant personal data (for example Articles 7, 11, 20–22)",
+      "applicability": "potentially relevant to an organisation processing personal data; verify actual role, contracts, latest Kazakh/Russian text and exceptions"
+    },
+    {
+      "title": "Kazakhstan Law On Cybersecurity, No. 418-V (formerly On Informatization)",
+      "version": "24 Nov 2015; 2026 amendments and updated title; Adilet checked 14 Nov 2026",
+      "url": "https://adilet.zan.kz/rus/docs/Z1500000418",
+      "supports": "Question 2: check which cybersecurity duties or uniform requirements apply (including Article 54-1 scope)",
+      "applicability": "depends on the legal status of the organisation, systems, state integration and criticality; not all duties automatically apply"
+    },
+    {
+      "title": "Microsoft Learn: icacls command",
+      "version": "online reference; checked 14 Nov 2026",
+      "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/icacls",
+      "supports": "F5 planned Windows NTFS ACL commands and inheritance checks",
+      "applicability": "authorised disposable Windows VM only"
+    },
+    {
+      "title": "Linux acl(5) manual",
+      "version": "online reference; checked 14 Nov 2026",
+      "url": "https://man7.org/linux/man-pages/man5/acl.5.html",
+      "supports": "F5 POSIX ACL concepts, effective permissions, default ACLs",
+      "applicability": "authorised disposable Linux VM with an ACL-capable filesystem"
+    }
+  ],
+  "unresolved_issues": []
+}
